@@ -7,7 +7,7 @@ Kinous Limited, London.
 Objects that look the same can behave differently: the four bananas above share their shape and are thrown
 identically, but each hides a different mass in a different place. A recognized object frame extended with velocity, force and
 mass distribution predicts these motions and identifies the object from a few throws
-([paper](https://arxiv.org/abs/XXXX.XXXXX), [kineframe](https://github.com/kinous-ai/kineframe)).
+([paper](https://arxiv.org/abs/2611.39629), [kineframe](https://github.com/kinous-ai/kineframe)).
 
 ## Open work
 
